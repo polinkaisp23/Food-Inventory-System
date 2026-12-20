@@ -1,0 +1,189 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ui version="4.0">
+  <class>PurchasesPage</class>
+  <widget class="QWidget" name="PurchasesPage">
+    <property name="windowTitle">
+      <string>Заявки на закупку</string>
+    </property>
+    <layout class="QVBoxLayout" name="page_layout">
+      <property name="spacing">
+        <number>12</number>
+      </property>
+      <property name="leftMargin">
+        <number>24</number>
+      </property>
+      <property name="rightMargin">
+        <number>24</number>
+      </property>
+      <property name="topMargin">
+        <number>24</number>
+      </property>
+      <property name="bottomMargin">
+        <number>24</number>
+      </property>
+      <item>
+        <layout class="QHBoxLayout" name="title_layout" stretch="1,0,0,0">
+          <property name="spacing">
+            <number>10</number>
+          </property>
+          <property name="leftMargin">
+            <number>0</number>
+          </property>
+          <property name="rightMargin">
+            <number>0</number>
+          </property>
+          <property name="topMargin">
+            <number>0</number>
+          </property>
+          <property name="bottomMargin">
+            <number>0</number>
+          </property>
+          <item>
+            <widget class="QLabel" name="page_title_lbl">
+              <property name="text">
+                <string>Заявки на закупку</string>
+              </property>
+              <property name="wordWrap">
+                <bool>true</bool>
+              </property>
+              <property name="sizePolicy">
+                <sizepolicy hsizetype="Expanding" vsizetype="Preferred">
+                  <horstretch>1</horstretch>
+                  <verstretch>0</verstretch>
+                </sizepolicy>
+              </property>
+            </widget>
+          </item>
+          <item>
+            <widget class="QPushButton" name="back_btn">
+              <property name="text">
+                <string>Назад</string>
+              </property>
+            </widget>
+          </item>
+          <item>
+            <widget class="QPushButton" name="needs_btn">
+              <property name="text">
+                <string>Сформировать закупку</string>
+              </property>
+            </widget>
+          </item>
+          <item>
+            <widget class="QPushButton" name="add_btn">
+              <property name="text">
+                <string>Добавить заявку</string>
+              </property>
+            </widget>
+          </item>
+        </layout>
+      </item>
+      <item>
+        <widget class="QTableWidget" name="purchases_table">
+          <property name="editTriggers">
+            <set>QAbstractItemView::NoEditTriggers</set>
+          </property>
+          <property name="selectionBehavior">
+            <enum>QAbstractItemView::SelectRows</enum>
+          </property>
+          <property name="selectionMode">
+            <enum>QAbstractItemView::SingleSelection</enum>
+          </property>
+          <property name="columnCount">
+            <number>7</number>
+          </property>
+          <column>
+            <property name="text">
+              <string>ID</string>
+            </property>
+          </column>
+          <column>
+            <property name="text">
+              <string>Продукт</string>
+            </property>
+          </column>
+          <column>
+            <property name="text">
+              <string>Количество</string>
+            </property>
+          </column>
+          <column>
+            <property name="text">
+              <string>Дата заявки</string>
+            </property>
+          </column>
+          <column>
+            <property name="text">
+              <string>Статус</string>
+            </property>
+          </column>
+          <column>
+            <property name="text">
+              <string>Ответственный</string>
+            </property>
+          </column>
+          <column>
+            <property name="text">
+              <string>Комментарий</string>
+            </property>
+          </column>
+        </widget>
+      </item>
+      <item>
+        <widget class="QFrame" name="process_panel">
+          <property name="styleSheet">
+            <string>QFrame#process_panel { background: #EEF5EF; border: 1px solid #D4E3D8; border-radius: 6px; }</string>
+          </property>
+          <layout class="QHBoxLayout" name="process_layout" stretch="1,1,0">
+            <property name="spacing">
+              <number>10</number>
+            </property>
+            <property name="leftMargin">
+              <number>10</number>
+            </property>
+            <property name="rightMargin">
+              <number>10</number>
+            </property>
+            <property name="topMargin">
+              <number>10</number>
+            </property>
+            <property name="bottomMargin">
+              <number>10</number>
+            </property>
+            <item>
+              <widget class="QLabel" name="process_lbl">
+                <property name="text">
+                  <string>Новый статус выбранной заявки</string>
+                </property>
+                <property name="wordWrap">
+                  <bool>true</bool>
+                </property>
+              </widget>
+            </item>
+            <item>
+              <widget class="QComboBox" name="process_cb" />
+            </item>
+            <item>
+              <widget class="QPushButton" name="process_btn">
+                <property name="text">
+                  <string>Обработать заявку</string>
+                </property>
+              </widget>
+            </item>
+          </layout>
+        </widget>
+      </item>
+      <item>
+        <widget class="QLabel" name="count_lbl">
+          <property name="text">
+            <string />
+          </property>
+          <property name="wordWrap">
+            <bool>true</bool>
+          </property>
+        </widget>
+      </item>
+    </layout>
+  </widget>
+  <resources />
+  <connections />
+</ui>

@@ -1,0 +1,283 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ui version="4.0">
+  <class>OrderForm</class>
+  <widget class="QWidget" name="OrderForm">
+    <property name="windowTitle">
+      <string>Заказ блюд</string>
+    </property>
+    <layout class="QVBoxLayout" name="page_layout">
+      <property name="spacing">
+        <number>12</number>
+      </property>
+      <property name="leftMargin">
+        <number>24</number>
+      </property>
+      <property name="rightMargin">
+        <number>24</number>
+      </property>
+      <property name="topMargin">
+        <number>24</number>
+      </property>
+      <property name="bottomMargin">
+        <number>24</number>
+      </property>
+      <item>
+        <layout class="QHBoxLayout" name="title_layout" stretch="1">
+          <property name="spacing">
+            <number>10</number>
+          </property>
+          <property name="leftMargin">
+            <number>0</number>
+          </property>
+          <property name="rightMargin">
+            <number>0</number>
+          </property>
+          <property name="topMargin">
+            <number>0</number>
+          </property>
+          <property name="bottomMargin">
+            <number>0</number>
+          </property>
+          <item>
+            <widget class="QLabel" name="page_title_lbl">
+              <property name="text">
+                <string>Создание заказа блюд</string>
+              </property>
+              <property name="wordWrap">
+                <bool>true</bool>
+              </property>
+              <property name="sizePolicy">
+                <sizepolicy hsizetype="Expanding" vsizetype="Preferred">
+                  <horstretch>1</horstretch>
+                  <verstretch>0</verstretch>
+                </sizepolicy>
+              </property>
+            </widget>
+          </item>
+        </layout>
+      </item>
+      <item>
+        <widget class="QFrame" name="basket_panel">
+          <property name="styleSheet">
+            <string>QFrame#basket_panel { background: #EEF5EF; border: 1px solid #D4E3D8; border-radius: 6px; }</string>
+          </property>
+          <layout class="QHBoxLayout" name="basket_controls" stretch="2,1,0">
+            <property name="spacing">
+              <number>10</number>
+            </property>
+            <property name="leftMargin">
+              <number>10</number>
+            </property>
+            <property name="rightMargin">
+              <number>10</number>
+            </property>
+            <property name="topMargin">
+              <number>10</number>
+            </property>
+            <property name="bottomMargin">
+              <number>10</number>
+            </property>
+            <item>
+              <layout class="QVBoxLayout" name="dish_layout">
+                <property name="spacing">
+                  <number>4</number>
+                </property>
+                <property name="leftMargin">
+                  <number>0</number>
+                </property>
+                <property name="rightMargin">
+                  <number>0</number>
+                </property>
+                <property name="topMargin">
+                  <number>0</number>
+                </property>
+                <property name="bottomMargin">
+                  <number>0</number>
+                </property>
+                <item>
+                  <widget class="QLabel" name="dish_lbl">
+                    <property name="text">
+                      <string>Блюдо</string>
+                    </property>
+                    <property name="wordWrap">
+                      <bool>true</bool>
+                    </property>
+                  </widget>
+                </item>
+                <item>
+                  <widget class="QComboBox" name="dish_cb" />
+                </item>
+              </layout>
+            </item>
+            <item>
+              <layout class="QVBoxLayout" name="quantity_layout">
+                <property name="spacing">
+                  <number>4</number>
+                </property>
+                <property name="leftMargin">
+                  <number>0</number>
+                </property>
+                <property name="rightMargin">
+                  <number>0</number>
+                </property>
+                <property name="topMargin">
+                  <number>0</number>
+                </property>
+                <property name="bottomMargin">
+                  <number>0</number>
+                </property>
+                <item>
+                  <widget class="QLabel" name="quantity_lbl">
+                    <property name="text">
+                      <string>Количество порций</string>
+                    </property>
+                    <property name="wordWrap">
+                      <bool>true</bool>
+                    </property>
+                  </widget>
+                </item>
+                <item>
+                  <widget class="QSpinBox" name="quantity_sb">
+                    <property name="minimum">
+                      <number>1</number>
+                    </property>
+                    <property name="maximum">
+                      <number>999</number>
+                    </property>
+                  </widget>
+                </item>
+              </layout>
+            </item>
+            <item>
+              <widget class="QPushButton" name="add_btn">
+                <property name="text">
+                  <string>Добавить блюдо</string>
+                </property>
+              </widget>
+            </item>
+          </layout>
+        </widget>
+      </item>
+      <item>
+        <widget class="QTableWidget" name="basket_table">
+          <property name="editTriggers">
+            <set>QAbstractItemView::NoEditTriggers</set>
+          </property>
+          <property name="selectionBehavior">
+            <enum>QAbstractItemView::SelectRows</enum>
+          </property>
+          <property name="selectionMode">
+            <enum>QAbstractItemView::SingleSelection</enum>
+          </property>
+          <property name="columnCount">
+            <number>4</number>
+          </property>
+          <column>
+            <property name="text">
+              <string>Блюдо</string>
+            </property>
+          </column>
+          <column>
+            <property name="text">
+              <string>Кол-во</string>
+            </property>
+          </column>
+          <column>
+            <property name="text">
+              <string>Цена, ₽</string>
+            </property>
+          </column>
+          <column>
+            <property name="text">
+              <string>Сумма, ₽</string>
+            </property>
+          </column>
+        </widget>
+      </item>
+      <item>
+        <layout class="QHBoxLayout" name="total_layout" stretch="1,0">
+          <property name="spacing">
+            <number>10</number>
+          </property>
+          <property name="leftMargin">
+            <number>0</number>
+          </property>
+          <property name="rightMargin">
+            <number>0</number>
+          </property>
+          <property name="topMargin">
+            <number>0</number>
+          </property>
+          <property name="bottomMargin">
+            <number>0</number>
+          </property>
+          <item>
+            <widget class="QLabel" name="total_lbl">
+              <property name="text">
+                <string>Итого: 0,00 ₽</string>
+              </property>
+              <property name="wordWrap">
+                <bool>true</bool>
+              </property>
+            </widget>
+          </item>
+          <item>
+            <widget class="QPushButton" name="remove_btn">
+              <property name="text">
+                <string>Убрать позицию</string>
+              </property>
+            </widget>
+          </item>
+        </layout>
+      </item>
+      <item>
+        <layout class="QHBoxLayout" name="footer_layout">
+          <property name="spacing">
+            <number>10</number>
+          </property>
+          <property name="leftMargin">
+            <number>0</number>
+          </property>
+          <property name="rightMargin">
+            <number>0</number>
+          </property>
+          <property name="topMargin">
+            <number>0</number>
+          </property>
+          <property name="bottomMargin">
+            <number>0</number>
+          </property>
+          <item>
+            <widget class="QPushButton" name="back_btn">
+              <property name="text">
+                <string>Назад</string>
+              </property>
+            </widget>
+          </item>
+          <item>
+            <spacer name="footer_spacer">
+              <property name="orientation">
+                <enum>Qt::Horizontal</enum>
+              </property>
+              <property name="sizeHint">
+                <size>
+                  <width>40</width>
+                  <height>20</height>
+                </size>
+              </property>
+            </spacer>
+          </item>
+          <item>
+            <widget class="QPushButton" name="save_btn">
+              <property name="text">
+                <string>Оформить заказ</string>
+              </property>
+            </widget>
+          </item>
+        </layout>
+      </item>
+    </layout>
+  </widget>
+  <resources />
+  <connections />
+</ui>

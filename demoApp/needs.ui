@@ -1,0 +1,143 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ui version="4.0">
+  <class>NeedsPage</class>
+  <widget class="QWidget" name="NeedsPage">
+    <property name="windowTitle">
+      <string>Потребность в закупках</string>
+    </property>
+    <layout class="QVBoxLayout" name="page_layout">
+      <property name="spacing">
+        <number>12</number>
+      </property>
+      <property name="leftMargin">
+        <number>24</number>
+      </property>
+      <property name="rightMargin">
+        <number>24</number>
+      </property>
+      <property name="topMargin">
+        <number>24</number>
+      </property>
+      <property name="bottomMargin">
+        <number>24</number>
+      </property>
+      <item>
+        <layout class="QHBoxLayout" name="title_layout" stretch="1,0,0">
+          <property name="spacing">
+            <number>10</number>
+          </property>
+          <property name="leftMargin">
+            <number>0</number>
+          </property>
+          <property name="rightMargin">
+            <number>0</number>
+          </property>
+          <property name="topMargin">
+            <number>0</number>
+          </property>
+          <property name="bottomMargin">
+            <number>0</number>
+          </property>
+          <item>
+            <widget class="QLabel" name="page_title_lbl">
+              <property name="text">
+                <string>Потребность в закупках</string>
+              </property>
+              <property name="wordWrap">
+                <bool>true</bool>
+              </property>
+              <property name="sizePolicy">
+                <sizepolicy hsizetype="Expanding" vsizetype="Preferred">
+                  <horstretch>1</horstretch>
+                  <verstretch>0</verstretch>
+                </sizepolicy>
+              </property>
+            </widget>
+          </item>
+          <item>
+            <widget class="QPushButton" name="back_btn">
+              <property name="text">
+                <string>Назад</string>
+              </property>
+            </widget>
+          </item>
+          <item>
+            <widget class="QPushButton" name="export_btn">
+              <property name="text">
+                <string>Сохранить список CSV</string>
+              </property>
+            </widget>
+          </item>
+        </layout>
+      </item>
+      <item>
+        <widget class="QLabel" name="hint_lbl">
+          <property name="text">
+            <string>Перечень рассчитан по минимальному запасу. Просроченный остаток считается непригодным для использования.</string>
+          </property>
+          <property name="wordWrap">
+            <bool>true</bool>
+          </property>
+        </widget>
+      </item>
+      <item>
+        <widget class="QTableWidget" name="needs_table">
+          <property name="editTriggers">
+            <set>QAbstractItemView::NoEditTriggers</set>
+          </property>
+          <property name="selectionBehavior">
+            <enum>QAbstractItemView::SelectRows</enum>
+          </property>
+          <property name="selectionMode">
+            <enum>QAbstractItemView::SingleSelection</enum>
+          </property>
+          <property name="columnCount">
+            <number>6</number>
+          </property>
+          <column>
+            <property name="text">
+              <string>Продукт</string>
+            </property>
+          </column>
+          <column>
+            <property name="text">
+              <string>Ед.</string>
+            </property>
+          </column>
+          <column>
+            <property name="text">
+              <string>Остаток</string>
+            </property>
+          </column>
+          <column>
+            <property name="text">
+              <string>Мин. запас</string>
+            </property>
+          </column>
+          <column>
+            <property name="text">
+              <string>Требуется</string>
+            </property>
+          </column>
+          <column>
+            <property name="text">
+              <string>Причина</string>
+            </property>
+          </column>
+        </widget>
+      </item>
+      <item>
+        <widget class="QLabel" name="count_lbl">
+          <property name="text">
+            <string />
+          </property>
+          <property name="wordWrap">
+            <bool>true</bool>
+          </property>
+        </widget>
+      </item>
+    </layout>
+  </widget>
+  <resources />
+  <connections />
+</ui>

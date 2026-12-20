@@ -1,0 +1,552 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ui version="4.0">
+  <class>ProductForm</class>
+  <widget class="QWidget" name="ProductForm">
+    <property name="windowTitle">
+      <string>Редактор продукта</string>
+    </property>
+    <layout class="QVBoxLayout" name="page_layout">
+      <property name="spacing">
+        <number>12</number>
+      </property>
+      <property name="leftMargin">
+        <number>24</number>
+      </property>
+      <property name="rightMargin">
+        <number>24</number>
+      </property>
+      <property name="topMargin">
+        <number>24</number>
+      </property>
+      <property name="bottomMargin">
+        <number>24</number>
+      </property>
+      <item>
+        <layout class="QHBoxLayout" name="title_layout" stretch="1">
+          <property name="spacing">
+            <number>10</number>
+          </property>
+          <property name="leftMargin">
+            <number>0</number>
+          </property>
+          <property name="rightMargin">
+            <number>0</number>
+          </property>
+          <property name="topMargin">
+            <number>0</number>
+          </property>
+          <property name="bottomMargin">
+            <number>0</number>
+          </property>
+          <item>
+            <widget class="QLabel" name="page_title_lbl">
+              <property name="text">
+                <string>Редактирование продукта</string>
+              </property>
+              <property name="wordWrap">
+                <bool>true</bool>
+              </property>
+              <property name="sizePolicy">
+                <sizepolicy hsizetype="Expanding" vsizetype="Preferred">
+                  <horstretch>1</horstretch>
+                  <verstretch>0</verstretch>
+                </sizepolicy>
+              </property>
+            </widget>
+          </item>
+        </layout>
+      </item>
+      <item>
+        <layout class="QHBoxLayout" name="fields_layout" stretch="0,1">
+          <property name="spacing">
+            <number>20</number>
+          </property>
+          <property name="leftMargin">
+            <number>0</number>
+          </property>
+          <property name="rightMargin">
+            <number>0</number>
+          </property>
+          <property name="topMargin">
+            <number>0</number>
+          </property>
+          <property name="bottomMargin">
+            <number>0</number>
+          </property>
+          <item>
+            <layout class="QVBoxLayout" name="photo_layout">
+              <property name="spacing">
+                <number>10</number>
+              </property>
+              <property name="leftMargin">
+                <number>0</number>
+              </property>
+              <property name="rightMargin">
+                <number>0</number>
+              </property>
+              <property name="topMargin">
+                <number>0</number>
+              </property>
+              <property name="bottomMargin">
+                <number>0</number>
+              </property>
+              <item>
+                <widget class="QLabel" name="photo_lbl">
+                  <property name="text">
+                    <string>Фото продукта</string>
+                  </property>
+                  <property name="wordWrap">
+                    <bool>true</bool>
+                  </property>
+                  <property name="minimumSize">
+                    <size>
+                      <width>300</width>
+                      <height>200</height>
+                    </size>
+                  </property>
+                  <property name="maximumSize">
+                    <size>
+                      <width>300</width>
+                      <height>200</height>
+                    </size>
+                  </property>
+                  <property name="alignment">
+                    <set>Qt::AlignCenter</set>
+                  </property>
+                  <property name="styleSheet">
+                    <string>border: 1px solid #A9BDB0; background: white;</string>
+                  </property>
+                </widget>
+              </item>
+              <item>
+                <widget class="QPushButton" name="browse_btn">
+                  <property name="text">
+                    <string>Загрузить / заменить фото</string>
+                  </property>
+                </widget>
+              </item>
+              <item>
+                <widget class="QPushButton" name="clear_btn">
+                  <property name="text">
+                    <string>Убрать фото</string>
+                  </property>
+                </widget>
+              </item>
+              <item>
+                <spacer name="photo_spacer">
+                  <property name="orientation">
+                    <enum>Qt::Vertical</enum>
+                  </property>
+                  <property name="sizeHint">
+                    <size>
+                      <width>20</width>
+                      <height>40</height>
+                    </size>
+                  </property>
+                </spacer>
+              </item>
+            </layout>
+          </item>
+          <item>
+            <layout class="QGridLayout" name="field_grid" columnstretch="1,1">
+              <property name="spacing">
+                <number>14</number>
+              </property>
+              <property name="leftMargin">
+                <number>0</number>
+              </property>
+              <property name="rightMargin">
+                <number>0</number>
+              </property>
+              <property name="topMargin">
+                <number>0</number>
+              </property>
+              <property name="bottomMargin">
+                <number>0</number>
+              </property>
+              <item row="0" column="0">
+                <layout class="QVBoxLayout" name="id_layout">
+                  <property name="spacing">
+                    <number>4</number>
+                  </property>
+                  <property name="leftMargin">
+                    <number>0</number>
+                  </property>
+                  <property name="rightMargin">
+                    <number>0</number>
+                  </property>
+                  <property name="topMargin">
+                    <number>0</number>
+                  </property>
+                  <property name="bottomMargin">
+                    <number>0</number>
+                  </property>
+                  <item>
+                    <widget class="QLabel" name="id_lbl">
+                      <property name="text">
+                        <string>ID</string>
+                      </property>
+                      <property name="wordWrap">
+                        <bool>true</bool>
+                      </property>
+                    </widget>
+                  </item>
+                  <item>
+                    <widget class="QLineEdit" name="id_le">
+                      <property name="readOnly">
+                        <bool>true</bool>
+                      </property>
+                    </widget>
+                  </item>
+                </layout>
+              </item>
+              <item row="0" column="1">
+                <layout class="QVBoxLayout" name="name_layout">
+                  <property name="spacing">
+                    <number>4</number>
+                  </property>
+                  <property name="leftMargin">
+                    <number>0</number>
+                  </property>
+                  <property name="rightMargin">
+                    <number>0</number>
+                  </property>
+                  <property name="topMargin">
+                    <number>0</number>
+                  </property>
+                  <property name="bottomMargin">
+                    <number>0</number>
+                  </property>
+                  <item>
+                    <widget class="QLabel" name="name_lbl">
+                      <property name="text">
+                        <string>Наименование</string>
+                      </property>
+                      <property name="wordWrap">
+                        <bool>true</bool>
+                      </property>
+                    </widget>
+                  </item>
+                  <item>
+                    <widget class="QLineEdit" name="name_le">
+                      <property name="placeholderText">
+                        <string>Введите название</string>
+                      </property>
+                    </widget>
+                  </item>
+                </layout>
+              </item>
+              <item row="1" column="0">
+                <layout class="QVBoxLayout" name="category_layout">
+                  <property name="spacing">
+                    <number>4</number>
+                  </property>
+                  <property name="leftMargin">
+                    <number>0</number>
+                  </property>
+                  <property name="rightMargin">
+                    <number>0</number>
+                  </property>
+                  <property name="topMargin">
+                    <number>0</number>
+                  </property>
+                  <property name="bottomMargin">
+                    <number>0</number>
+                  </property>
+                  <item>
+                    <widget class="QLabel" name="category_lbl">
+                      <property name="text">
+                        <string>Категория</string>
+                      </property>
+                      <property name="wordWrap">
+                        <bool>true</bool>
+                      </property>
+                    </widget>
+                  </item>
+                  <item>
+                    <widget class="QComboBox" name="category_cb" />
+                  </item>
+                </layout>
+              </item>
+              <item row="1" column="1">
+                <layout class="QVBoxLayout" name="unit_layout">
+                  <property name="spacing">
+                    <number>4</number>
+                  </property>
+                  <property name="leftMargin">
+                    <number>0</number>
+                  </property>
+                  <property name="rightMargin">
+                    <number>0</number>
+                  </property>
+                  <property name="topMargin">
+                    <number>0</number>
+                  </property>
+                  <property name="bottomMargin">
+                    <number>0</number>
+                  </property>
+                  <item>
+                    <widget class="QLabel" name="unit_lbl">
+                      <property name="text">
+                        <string>Единица измерения</string>
+                      </property>
+                      <property name="wordWrap">
+                        <bool>true</bool>
+                      </property>
+                    </widget>
+                  </item>
+                  <item>
+                    <widget class="QComboBox" name="unit_cb" />
+                  </item>
+                </layout>
+              </item>
+              <item row="2" column="0">
+                <layout class="QVBoxLayout" name="stock_layout">
+                  <property name="spacing">
+                    <number>4</number>
+                  </property>
+                  <property name="leftMargin">
+                    <number>0</number>
+                  </property>
+                  <property name="rightMargin">
+                    <number>0</number>
+                  </property>
+                  <property name="topMargin">
+                    <number>0</number>
+                  </property>
+                  <property name="bottomMargin">
+                    <number>0</number>
+                  </property>
+                  <item>
+                    <widget class="QLabel" name="stock_lbl">
+                      <property name="text">
+                        <string>Остаток на складе</string>
+                      </property>
+                      <property name="wordWrap">
+                        <bool>true</bool>
+                      </property>
+                    </widget>
+                  </item>
+                  <item>
+                    <widget class="QDoubleSpinBox" name="stock_sb">
+                      <property name="decimals">
+                        <number>3</number>
+                      </property>
+                      <property name="maximum">
+                        <double>999999999.0</double>
+                      </property>
+                      <property name="singleStep">
+                        <double>1.0</double>
+                      </property>
+                    </widget>
+                  </item>
+                </layout>
+              </item>
+              <item row="2" column="1">
+                <layout class="QVBoxLayout" name="minimum_layout">
+                  <property name="spacing">
+                    <number>4</number>
+                  </property>
+                  <property name="leftMargin">
+                    <number>0</number>
+                  </property>
+                  <property name="rightMargin">
+                    <number>0</number>
+                  </property>
+                  <property name="topMargin">
+                    <number>0</number>
+                  </property>
+                  <property name="bottomMargin">
+                    <number>0</number>
+                  </property>
+                  <item>
+                    <widget class="QLabel" name="minimum_lbl">
+                      <property name="text">
+                        <string>Минимальный запас</string>
+                      </property>
+                      <property name="wordWrap">
+                        <bool>true</bool>
+                      </property>
+                    </widget>
+                  </item>
+                  <item>
+                    <widget class="QDoubleSpinBox" name="min_stock_sb">
+                      <property name="decimals">
+                        <number>3</number>
+                      </property>
+                      <property name="maximum">
+                        <double>999999999.0</double>
+                      </property>
+                      <property name="singleStep">
+                        <double>1.0</double>
+                      </property>
+                    </widget>
+                  </item>
+                </layout>
+              </item>
+              <item row="3" column="0">
+                <layout class="QVBoxLayout" name="price_layout">
+                  <property name="spacing">
+                    <number>4</number>
+                  </property>
+                  <property name="leftMargin">
+                    <number>0</number>
+                  </property>
+                  <property name="rightMargin">
+                    <number>0</number>
+                  </property>
+                  <property name="topMargin">
+                    <number>0</number>
+                  </property>
+                  <property name="bottomMargin">
+                    <number>0</number>
+                  </property>
+                  <item>
+                    <widget class="QLabel" name="price_lbl">
+                      <property name="text">
+                        <string>Цена за единицу, ₽</string>
+                      </property>
+                      <property name="wordWrap">
+                        <bool>true</bool>
+                      </property>
+                    </widget>
+                  </item>
+                  <item>
+                    <widget class="QDoubleSpinBox" name="price_sb">
+                      <property name="decimals">
+                        <number>2</number>
+                      </property>
+                      <property name="maximum">
+                        <double>999999999.0</double>
+                      </property>
+                      <property name="singleStep">
+                        <double>1.0</double>
+                      </property>
+                    </widget>
+                  </item>
+                </layout>
+              </item>
+              <item row="3" column="1">
+                <layout class="QVBoxLayout" name="expiry_layout">
+                  <property name="spacing">
+                    <number>4</number>
+                  </property>
+                  <property name="leftMargin">
+                    <number>0</number>
+                  </property>
+                  <property name="rightMargin">
+                    <number>0</number>
+                  </property>
+                  <property name="topMargin">
+                    <number>0</number>
+                  </property>
+                  <property name="bottomMargin">
+                    <number>0</number>
+                  </property>
+                  <item>
+                    <widget class="QLabel" name="expiry_lbl">
+                      <property name="text">
+                        <string>Срок годности</string>
+                      </property>
+                      <property name="wordWrap">
+                        <bool>true</bool>
+                      </property>
+                    </widget>
+                  </item>
+                  <item>
+                    <widget class="QDateEdit" name="expiry_de">
+                      <property name="displayFormat">
+                        <string>dd.MM.yyyy</string>
+                      </property>
+                      <property name="calendarPopup">
+                        <bool>true</bool>
+                      </property>
+                    </widget>
+                  </item>
+                </layout>
+              </item>
+            </layout>
+          </item>
+        </layout>
+      </item>
+      <item>
+        <widget class="QLabel" name="hint_lbl">
+          <property name="text">
+            <string>Допустимы неотрицательные остаток, минимальный запас и цена. Срок годности при сохранении не может быть в прошлом.</string>
+          </property>
+          <property name="wordWrap">
+            <bool>true</bool>
+          </property>
+        </widget>
+      </item>
+      <item>
+        <spacer name="form_spacer">
+          <property name="orientation">
+            <enum>Qt::Vertical</enum>
+          </property>
+          <property name="sizeHint">
+            <size>
+              <width>20</width>
+              <height>40</height>
+            </size>
+          </property>
+        </spacer>
+      </item>
+      <item>
+        <layout class="QHBoxLayout" name="footer_layout">
+          <property name="spacing">
+            <number>10</number>
+          </property>
+          <property name="leftMargin">
+            <number>0</number>
+          </property>
+          <property name="rightMargin">
+            <number>0</number>
+          </property>
+          <property name="topMargin">
+            <number>0</number>
+          </property>
+          <property name="bottomMargin">
+            <number>0</number>
+          </property>
+          <item>
+            <widget class="QPushButton" name="back_btn">
+              <property name="text">
+                <string>Назад</string>
+              </property>
+            </widget>
+          </item>
+          <item>
+            <spacer name="footer_spacer">
+              <property name="orientation">
+                <enum>Qt::Horizontal</enum>
+              </property>
+              <property name="sizeHint">
+                <size>
+                  <width>40</width>
+                  <height>20</height>
+                </size>
+              </property>
+            </spacer>
+          </item>
+          <item>
+            <widget class="QPushButton" name="delete_btn">
+              <property name="text">
+                <string>Удалить</string>
+              </property>
+            </widget>
+          </item>
+          <item>
+            <widget class="QPushButton" name="save_btn">
+              <property name="text">
+                <string>Сохранить</string>
+              </property>
+            </widget>
+          </item>
+        </layout>
+      </item>
+    </layout>
+  </widget>
+  <resources />
+  <connections />
+</ui>
